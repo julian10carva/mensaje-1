@@ -2,30 +2,47 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Un mensaje</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: #ffffff;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 25px;
-      box-sizing: border-box;
-    }
-    p {
-      font-size: 23px;
-      color: #222222;
-      line-height: 1.6;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un mensaje especial</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.12), rgba(0,0,0,0.12)),
+    url('fondo-navidad.png');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Georgia, serif;
+}
+
+.mensaje {
+  color: white;
+  text-align: center;
+  font-size: 25px;
+  line-height: 1.7;
+  text-shadow: 0 2px 8px #000;
+  max-width: 500px;
+}
+</style>
 </head>
+
 <body>
-  <p>Aquí aparecerá tu mensaje.</p>
+  <div class="mensaje">
+    En esta Navidad quiero recordarte que hay personas que hacen nuestros días más especiales, incluso sin darse cuenta
+  </div>
 </body>
 </html>
